@@ -24,12 +24,12 @@ namespace BulletSharp.SoftBody
 		public bool MoveNext()
 		{
 			_i++;
-			return _i != _count;
+			return _i < _count;
 		}
 
 		public void Reset()
 		{
-			_i = 0;
+			_i = -1;
 		}
 
 		public Node Current => _array[_i];

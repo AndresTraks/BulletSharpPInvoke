@@ -49,12 +49,12 @@ namespace BulletSharp
 		public bool MoveNext()
 		{
 			_i++;
-			return _i != _count;
+			return _i < _count;
 		}
 
 		public void Reset()
 		{
-			_i = 0;
+			_i = -1;
 		}
 
 		public CompoundShapeChild Current => _array[_i];
@@ -82,12 +82,12 @@ namespace BulletSharp
 		public bool MoveNext()
 		{
 			_i++;
-			return _i != _count;
+			return _i < _count;
 		}
 
 		public void Reset()
 		{
-			_i = 0;
+			_i = -1;
 		}
 
 		public uint Current => _array[_i];
